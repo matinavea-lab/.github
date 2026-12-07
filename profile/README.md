@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/matinavea-lab/.github/main/profile/banner.svg" width="100%" alt="">
+
 # matinavea-lab 🪨💻
 
 Laboratorio personal de **Matías Navea**, geólogo.
