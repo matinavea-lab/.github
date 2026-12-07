@@ -4,7 +4,7 @@
 
 Laboratorio personal de **Matías Navea**, geólogo.
 
-Aquí reúno las apps y herramientas que desarrollo para la geología, la docencia y el día a día.
+
 
 ## Proyectos
 
